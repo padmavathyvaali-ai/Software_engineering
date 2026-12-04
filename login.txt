@@ -1,0 +1,5 @@
+LOGIN MODULE
+
+1. Username validation
+2. Password validation
+3. User authentication
